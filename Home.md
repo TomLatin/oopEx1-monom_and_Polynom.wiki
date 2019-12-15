@@ -12,7 +12,7 @@ A mathematical class that represents a monom so that each monom is built from a 
    ax^b, Where a is the coefficient b is the power and x is the variable.
 
 # * Polynom:
-Polynom is constructed of several monomiesis, In our implement we decided that the polynomial would be a list of monomies.
+Polynom is constructed of several monoms, In our implement we decided that the polynomial would be a list of monoms.
  ### For example:
     ax^b-cx^d+ex^f, Where a,c,e is the coefficients b,d,f is the powers and x is the variable.
 
