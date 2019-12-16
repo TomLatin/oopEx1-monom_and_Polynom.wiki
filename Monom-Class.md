@@ -1,6 +1,6 @@
 The Monom class is a mathematical class that produces ax^b objects where a is the coefficient b is the power and x is the variable and for every monom mathematical operations can be done.
 
-## There are 3 builders:
+## There are 3 constructors:
 
 1. A constructor that accepts two parameters represents the coefficient and b represents the non-negative power returns a new monom.
 
