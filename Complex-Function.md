@@ -18,3 +18,24 @@ Note that if the user gives the function the Operators: None or Error, the const
 
 ## The main functions of the complex function department:
 
+* plus: this method will add selected function f to this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* mul: this method will multiply selected function f with this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* div: this method will divide selected function f with this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* max: this method will return to this function the maximum of the selected function f and this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* min: this method will return to this function the minimum of the selected function f and this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* comp: This method wrap the function f with this function: this.f(f1(x)) and return to this function. Note that we copy the function accepted by the method and so if the original function changes it will not change in the complex function also if f is null the software throws an exception.
+
+* F: The function calculates the Y value at a point in this Complex Function.
+
+* InitFromString: Action done on a ComplexFunction But note that the ComplexFunction will not change at any point but only a new object type ComplexFunction will be created from the string. The algorithm is recursive 
+
+* Copy: This method return function object that is a copy of The ComplexFunction object that needs to be copied.(deep copy).
+
+* Equals: this method check if given Object c is equals to this ComplexFunction. The test is done by checking whether within a certain number range the two functions return the same Y value when both have the same X value.If one of the values returns the function FALSE then another check is made if 16 digits after the point are equal, then the test continues.
+This is all wrapped up in try..catch because if one of the values resets one of the functions and causes a divide by 0 the test will not stop.
+We will note that if it is precisely this value that indicates that our functions are not worth our function, you will not be able to recognize them.
