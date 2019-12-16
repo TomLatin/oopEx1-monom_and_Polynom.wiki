@@ -12,7 +12,7 @@ The Monom class is a mathematical class that produces ax^b objects where a is th
 
 
     7tl , 4^2 , (4+8) , 8*4 , 3/5 , 4..4 , (6-7) , (2+2)x^4 , x^2*3 , 3t,3t^7 , x^2*3 , x*x , 
-     (space)ax^b(space) , ax(space)^b , ax^(space)b , ax^-b.
+    (space)ax^b(space) , ax(space)^b , ax^(space)b , ax^-b.
 
 ####    Examples of good monoms are the following: 
 
