@@ -12,7 +12,7 @@ The Monom class is a mathematical class that produces ax^b objects where a is th
 
 
     7tl , 4^2 , (4+8) , 8*4 , 3/5 , 4..4 , (6-7) , (2+2)x^4 , x^2*3 , 3t,3t^7 , x^2*3 , x*x , 
-   (space)ax^b(space) , ax(space)^b , ax^(space)b , ax^-b.
+     (space)ax^b(space) , ax(space)^b , ax^(space)b , ax^-b.
 
 ####    Examples of good monoms are the following: 
 
@@ -34,8 +34,8 @@ The function checks whether one of the coefficients of the monomers is 0 if it s
 
 * F: Calculates the Y value at point X in the monom.
 
-* is Zero: Checks whether the monom is the zero monom.
+* Is Zero: Checks whether the monom is the zero monom.
 
-* initFromString: Action done on a monom, but note that the monum will not change at any point but only a new object type function will be created from the string the function receives.
+* InitFromString: Action done on a monom, but note that the monum will not change at any point but only a new object type function will be created from the string the function receives.
 
-* copy: Copies a monom to a type object function.
+* Copy: Copies a monom to a type object function.
