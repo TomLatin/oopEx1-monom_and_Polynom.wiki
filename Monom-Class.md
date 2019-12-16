@@ -1,4 +1,4 @@
-The Monom class is a mathematical class that produces ax^b objects where a is the coefficient b is the holding and x is the variable and for every monom mathematical operations can be done.
+The Monom class is a mathematical class that produces ax^b objects where a is the coefficient b is the power and x is the variable and for every monom mathematical operations can be done.
 
 ## There are 3 builders:
 
@@ -39,4 +39,3 @@ The function checks whether one of the coefficients of the monomers is 0 if it s
 * initFromString: Action done on a monom, but note that the monum will not change at any point but only a new object type function will be created from the string the function receives.
 
 * copy: Copies a monom to a type object function.
-
