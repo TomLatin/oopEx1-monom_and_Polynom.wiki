@@ -15,7 +15,7 @@ Examples of bad polynoms are the following:
 Examples of good polynoms are the following:
 x, 3+1.4x^3-34x, 2+2x^2+4x^5,a(space)x^b+cx^d
 
-## The main functions of the monom department:
+## The main functions of the polynom department:
 * Add monom: Adds a monom to the polynom. First, the function checks whether a monom exists in a polynom that has the same power as the given monom, if so they are connected.
 If the function does not find an equally power, then add the monom to the polynom using a linked list function
 and then the linked list is sent to check if we destroyed the polynomial sort in the process ie whether the polynomial is not sorted from high to low power, if the polynomial is not sorted it will be corrected
