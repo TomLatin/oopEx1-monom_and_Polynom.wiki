@@ -2,7 +2,7 @@ The Monom class is a mathematical class that produces ax^b objects where a is th
 
 ## There are 3 constructors:
 
-1. A constructor that accepts two parameters represents the coefficient and b represents the non-negative power returns a new monom.
+1. A constructor that accepts two parameters a represents the coefficient and b represents the non-negative power returns a new monom.
 
 2. A copy constructor that receives a monom and returns a new monom which is a copy of the original.
 
